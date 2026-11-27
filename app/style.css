@@ -1,0 +1,102 @@
+:root {
+  --ink: #1c1410;
+  --paper: #fff8ef;
+  --card: #ffffff;
+  --gold: #b45309;
+  --gold-soft: #fef3c7;
+  --green: #166534;
+  --green-soft: #dcfce7;
+  --grey: #57534e;
+  --line: #e7dcc8;
+  --red: #b91c1c;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+.hero {
+  background: #1c1410;
+  color: #fff8ef;
+  padding: 2.5rem 1.25rem 2rem;
+  text-align: center;
+}
+.eyebrow { letter-spacing: .18em; font-size: .8rem; color: #fbbf24; margin: 0 0 .5rem; }
+.hero h1 { font-size: 3rem; margin: 0; letter-spacing: -.02em; }
+.tagline { max-width: 44rem; margin: .75rem auto 1.5rem; color: #e7dcc8; }
+.stats {
+  display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;
+  margin: 0; padding: 0;
+}
+.stats div {
+  background: #292019; border: 1px solid #44403c; border-radius: .75rem;
+  padding: .75rem 1.25rem; min-width: 9rem;
+}
+.stats dt { font-size: .8rem; color: #d6d3d1; }
+.stats dd { font-size: 1.5rem; font-weight: 700; margin: .25rem 0 0; color: #fbbf24; }
+main, .detail, footer { max-width: 72rem; margin: 0 auto; padding: 0 1.25rem; }
+.controls {
+  display: flex; flex-wrap: wrap; gap: .75rem; align-items: end;
+  background: var(--card); border: 1px solid var(--line); border-radius: .75rem;
+  padding: 1rem; margin: 1.5rem 0 1rem;
+}
+.controls label { display: flex; flex-direction: column; gap: .25rem; font-size: .85rem; font-weight: 600; }
+.controls input, .controls select {
+  font: inherit; padding: .5rem .6rem; border: 1px solid #d6d3d1; border-radius: .5rem;
+  background: #fff; min-width: 10rem;
+}
+.controls input[type="search"] { min-width: 16rem; }
+.count { width: 100%; margin: 0; color: var(--grey); font-size: .9rem; }
+.grid {
+  display: grid; gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr));
+}
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: .75rem;
+  padding: 1rem; display: flex; flex-direction: column; gap: .4rem;
+}
+.card-top { display: flex; gap: .5rem; align-items: center; }
+.badge {
+  background: var(--red); color: #fff; font-weight: 800; border-radius: .4rem;
+  padding: .15rem .5rem; font-size: .9rem;
+}
+.signal { font-size: .7rem; font-weight: 800; letter-spacing: .06em; border-radius: .4rem; padding: .2rem .45rem; }
+.signal-new-low { background: var(--green-soft); color: var(--green); }
+.signal-strong { background: var(--gold-soft); color: var(--gold); }
+.signal-routine { background: #f5f5f4; color: var(--grey); }
+.card-name { font-size: 1.05rem; margin: 0; line-height: 1.3; }
+.card-name a { color: inherit; text-decoration: none; }
+.card-name a:hover { text-decoration: underline; }
+.card-meta { margin: 0; color: var(--grey); font-size: .9rem; }
+.card-price { margin: .25rem 0 0; }
+.card-price .sale { font-size: 1.6rem; font-weight: 800; color: var(--red); }
+.card-price .usual { color: var(--grey); text-decoration: line-through; margin-left: .4rem; }
+.card-save { margin: 0; font-weight: 700; color: var(--green); }
+.card-note { margin: 0; font-size: .92rem; }
+.card-checked { margin: 0; font-size: .8rem; color: var(--grey); }
+.cta {
+  margin-top: auto; display: inline-block; text-align: center;
+  background: var(--gold); color: #fff; font-weight: 700; text-decoration: none;
+  border-radius: .5rem; padding: .6rem .9rem;
+}
+.cta:hover { background: #92400e; }
+.cta-big { font-size: 1.1rem; padding: .8rem 1.2rem; margin-top: 1rem; }
+.empty { grid-column: 1 / -1; color: var(--grey); }
+.how { margin: 2rem 0; }
+.how h2 { font-size: 1.3rem; }
+.detail { padding-top: 1.5rem; padding-bottom: 2rem; }
+.detail h2 { font-size: 1.8rem; margin: .5rem 0; }
+.detail-meta { color: var(--grey); }
+.detail-price .sale { font-size: 2.2rem; font-weight: 800; color: var(--red); }
+.detail-price .usual { color: var(--grey); text-decoration: line-through; font-size: 1.2rem; margin-left: .5rem; }
+.detail-save { font-weight: 700; color: var(--green); font-size: 1.1rem; }
+.back a { color: var(--gold); font-weight: 600; }
+footer { color: var(--grey); font-size: .85rem; padding-bottom: 2rem; }
+@media (max-width: 560px) {
+  .hero h1 { font-size: 2.2rem; }
+  .controls input[type="search"] { min-width: 0; width: 100%; }
+  .controls label { flex: 1 1 40%; }
+  .grid { grid-template-columns: 1fr; }
+}
