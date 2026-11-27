@@ -133,6 +133,15 @@ export function init() {
   $('#stat-saving').textContent = money(totalSaving);
   $('#stat-avg').textContent = avgPct + '%';
   $('#stat-stores').textContent = STORES.length;
+  $('#clear-filters').addEventListener('click', () => {
+    searchEl.value = '';
+    categoryEl.value = 'all';
+    storeEl.value = 'all';
+    discountEl.value = '0';
+    sortEl.value = 'discount';
+    if (!detailEl.hidden) location.hash = '#/';
+    renderList();
+  });
   for (const el of [searchEl, categoryEl, storeEl, discountEl, sortEl]) {
     el.addEventListener('input', () => {
       if (!detailEl.hidden) location.hash = '#/';

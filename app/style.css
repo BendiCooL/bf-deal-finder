@@ -48,6 +48,11 @@ main, .detail, footer { max-width: 72rem; margin: 0 auto; padding: 0 1.25rem; }
   background: #fff; min-width: 10rem;
 }
 .controls input[type="search"] { min-width: 16rem; }
+.controls button {
+  font: inherit; font-weight: 700; padding: .5rem .9rem; border-radius: .5rem;
+  border: 1px solid #d6d3d1; background: #f5f5f4; cursor: pointer;
+}
+.controls button:hover { background: #e7e5e4; }
 .count { width: 100%; margin: 0; color: var(--grey); font-size: .9rem; }
 .grid {
   display: grid; gap: 1rem;
